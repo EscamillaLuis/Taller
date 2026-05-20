@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pio run *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(cd \"C:\\\\Users\\\\luis-\\\\Downloads\\\\smart-home-dashboard-thingsboard-main\\\\esp32\"; & \"$env:USERPROFILE\\\\.platformio\\\\penv\\\\Scripts\\\\pio.exe\" run 2>&1)"
+    ]
+  }
+}
