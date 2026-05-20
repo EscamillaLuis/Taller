@@ -7,9 +7,9 @@
 // -------------------------
 // Configuración WiFi y HTTP ThingsBoard
 // -------------------------
-const char* ssid = "PJEA-IoT";         
-const char* password = "Pi3.141592";      
-const char* access_token = "VKlXSwNhgJnAaOt3Oj7w"; 
+const char* ssid = "TU_SSID";         
+const char* password = "TU_CONTRASEÑA";      
+const char* access_token = "TU_ACCESS_TOKEN"; 
 
 // URL Base del Endpoint REST de ThingsBoard para Telemetría
 const String tb_url = "http://thingsboard.cloud/api/v1/" + String(access_token) + "/telemetry";

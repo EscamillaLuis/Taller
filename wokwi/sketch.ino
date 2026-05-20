@@ -25,7 +25,7 @@ constexpr int LED_PIN5 = 27;
 // Configuracion de WiFi y de ThingsBoard
 constexpr char WIFI_SSID[] = "Wokwi-GUEST";
 constexpr char WIFI_PASSWORD[] = "";
-constexpr char TOKEN[] = "TU_ACCESS_TOKEN_AQUI"; // Token del dispositivo
+constexpr char TOKEN[] = "TU_ACCESS_TOKEN"; // Token del dispositivo
 constexpr char THINGSBOARD_SERVER[] = "thingsboard.cloud";
 constexpr uint16_t THINGSBOARD_PORT = 1883U;
 constexpr uint32_t SERIAL_DEBUG_BAUD = 115200U;

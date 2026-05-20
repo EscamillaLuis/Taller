@@ -362,7 +362,7 @@
           "padding": "0px",
           "settings": {
             "deviceTitle": "Humedificador",
-            "deviceSubtitle": "Remax RT-A300",
+            "deviceSubtitle": "Humedificador",
             "imageName": "/api/images/public/4dkyQ3xhwWMgDUYcZSI71QNxndRSvaRt",
             "deviceName": "device1",
             "entityId": "ae0c69f0-524b-11f1-abf3-cbbdf6c67c13"
@@ -397,8 +397,8 @@
           "color": "rgba(0, 0, 0, 0.87)",
           "padding": "0px",
           "settings": {
-            "deviceTitle": "Candelabro",
-            "deviceSubtitle": "Accento ALG-789/2",
+            "deviceTitle": "Lampara",
+            "deviceSubtitle": "Lampara",
             "imageName": "/api/images/public/66XZY4m0NLWEjoqPcs2LGq9eIpO1NHNF",
             "deviceName": "device2",
             "entityId": "ae0c69f0-524b-11f1-abf3-cbbdf6c67c13"
@@ -434,7 +434,7 @@
           "padding": "0px",
           "settings": {
             "deviceTitle": "Bocina",
-            "deviceSubtitle": "Technics SC-C50",
+            "deviceSubtitle": "Bocina",
             "imageName": "/api/images/public/5PQcXwmknsmcI0JRKcmoctThfthMWG23",
             "deviceName": "device3",
             "entityId": "ae0c69f0-524b-11f1-abf3-cbbdf6c67c13"
@@ -470,7 +470,7 @@
           "padding": "0px",
           "settings": {
             "deviceTitle": "Aspiradora",
-            "deviceSubtitle": "RoboRock S6P02",
+            "deviceSubtitle": "Aspiradora",
             "imageName": "/api/images/public/Onnu5ttFRkOYYEhkGbjCOM0DGF0FEysk",
             "deviceName": "device4",
             "entityId": "ae0c69f0-524b-11f1-abf3-cbbdf6c67c13"
@@ -790,19 +790,7 @@
           "widgetCss": "",
           "pageSize": 1024,
           "noDataDisplayMessage": "",
-          "useDashboardTimewindow": false,
-          "displayTimewindow": true,
-          "timewindow": {
-            "selectedTab": 0,
-            "realtime": {
-              "realtimeType": 0,
-              "interval": 60000,
-              "timewindowMs": 900000
-            },
-            "aggregation": {
-              "type": "AVG"
-            }
-          }
+          "useDashboardTimewindow": true
         },
         "row": 0,
         "col": 0,
@@ -818,92 +806,92 @@
             "widgets": {
               "7242d810-73af-b245-7121-2242d09c2ee4": {
                 "sizeX": 8,
-                "sizeY": 1,
+                "sizeY": 2,
                 "row": 0,
                 "col": 1
               },
               "25ffc03c-0c66-86a9-53ee-652e014b8eff": {
                 "sizeX": 5,
-                "sizeY": 2,
-                "row": 1,
+                "sizeY": 3,
+                "row": 2,
                 "col": 1
               },
               "829be649-7c41-eb9e-552d-922b8e813f80": {
                 "sizeX": 5,
-                "sizeY": 2,
-                "row": 1,
+                "sizeY": 3,
+                "row": 2,
                 "col": 6
               },
               "6a8b6a6d-d74d-8b6b-8751-25c29f426750": {
                 "sizeX": 5,
-                "sizeY": 2,
-                "row": 1,
+                "sizeY": 3,
+                "row": 2,
                 "col": 11
               },
               "be3211df-c583-4da2-8e31-40d01720b010": {
                 "sizeX": 5,
-                "sizeY": 2,
-                "row": 1,
+                "sizeY": 3,
+                "row": 2,
                 "col": 16
               },
               "dde5277f-224a-45c5-9101-332d581e94aa": {
                 "sizeX": 8,
                 "sizeY": 6,
-                "row": 3,
+                "row": 5,
                 "col": 1
               },
               "553d2a26-d40e-a36d-320e-3a69472acae3": {
                 "sizeX": 12,
                 "sizeY": 6,
-                "row": 3,
+                "row": 5,
                 "col": 9
               },
               "3e95485d-5fb7-a669-2727-b85b4cb461db": {
                 "sizeX": 5,
                 "sizeY": 5,
-                "row": 9,
+                "row": 11,
                 "col": 1
               },
               "7382660b-82ef-ddee-bb77-9fd7874ab1e4": {
                 "sizeX": 5,
                 "sizeY": 5,
-                "row": 9,
+                "row": 11,
                 "col": 6
               },
               "7e674965-9fe5-983c-67b4-e8b098f002b0": {
                 "sizeX": 5,
                 "sizeY": 5,
-                "row": 9,
+                "row": 11,
                 "col": 11
               },
               "5c673a4f-c5e8-3f88-efeb-9b11dc9f2987": {
                 "sizeX": 5,
                 "sizeY": 5,
-                "row": 9,
+                "row": 11,
                 "col": 16
               },
               "5a4cd4e4-4635-e2a8-1fc2-3203f2bb614f": {
                 "sizeX": 8,
-                "sizeY": 8,
-                "row": 1,
+                "sizeY": 9,
+                "row": 2,
                 "col": 21
               },
               "bee8f0a6-034d-4431-17bd-6de4b7c8040d": {
                 "sizeX": 9,
-                "sizeY": 1,
-                "row": 14,
+                "sizeY": 2,
+                "row": 16,
                 "col": 1
               },
               "d437d885-cfb1-8e16-8b70-7fcd346b2196": {
                 "sizeX": 28,
                 "sizeY": 6,
-                "row": 15,
+                "row": 18,
                 "col": 1
               },
               "7da15a42-78f4-ec1d-d4f1-4ce14285c10a": {
                 "sizeX": 8,
                 "sizeY": 5,
-                "row": 9,
+                "row": 11,
                 "col": 21
               }
             },
